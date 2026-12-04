@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>غير متصل | Offline</title>
+<style>
+  :root{color-scheme:dark light}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#080c15;color:#f1f5f9;font-family:system-ui,-apple-system,'Segoe UI','Noto Sans Arabic',Tahoma,sans-serif;padding:24px;text-align:center}
+  @media (prefers-color-scheme:light){body{background:#f3f6fb;color:#0f172a}}
+  .box{max-width:360px}
+  .ico{width:72px;height:72px;margin:0 auto 20px;color:#38bdf8}
+  h1{font-size:1.4rem;margin:0 0 8px}
+  p{margin:0 0 20px;line-height:1.7;opacity:.8}
+  button{font:inherit;font-weight:600;min-height:52px;padding:0 28px;border:0;border-radius:16px;background:#38bdf8;color:#04121f;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="box">
+  <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9.5a14 14 0 0 1 19 0M5.5 13a9.5 9.5 0 0 1 13 0M8.6 16.4a5 5 0 0 1 6.8 0"/><path d="M12 19.8v.01"/><path d="M4 4l16 16"/></svg>
+  <h1>لا يوجد اتصال بالإنترنت</h1>
+  <p>تحتاج النظارة الذكية إلى الإنترنت لتحليل الصور. تأكد من تفعيل بيانات الهاتف ثم أعد المحاولة.<br><span dir="ltr">No internet connection. Enable mobile data and try again.</span></p>
+  <button onclick="location.reload()">إعادة المحاولة / Retry</button>
+</div>
+</body>
+</html>
